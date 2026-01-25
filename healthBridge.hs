@@ -1,7 +1,7 @@
 -- =========================================================
 -- HealthBridge Triad
 -- Projeto didático de Programação Funcional em Haskell
--- Alunos: Gutemberg Matos, 
+-- Alunos: Gutemberg Matos, Italo Amorim, João Pedro Campos, Lucas Henrique, Breno Costa
 -- =========================================================
 
 import Control.Monad.State
